@@ -22,7 +22,7 @@
   position: sticky;
   top: calc(var(--header-height, 4.5rem) + 1.5rem);
   transition: top 200ms linear;
-  font-family: "Montserrat", sans-serif;
+  font-family: "Fira Sans", sans-serif;
   font-size: 0.95rem;
 }
 
@@ -32,7 +32,7 @@ body:has(#quarto-header.headroom--unpinned) #quarto-document-content .research-n
 
 #quarto-document-content .research-nav .nav-title {
   margin-bottom: 0.6rem;
-  font-weight: bold;
+  font-weight: 600;
 }
 
 #quarto-document-content .research-nav .nav-item {
@@ -47,10 +47,6 @@ body:has(#quarto-header.headroom--unpinned) #quarto-document-content .research-n
 #quarto-document-content .research-nav .nav-item:hover,
 #quarto-document-content .research-nav .nav-item.active {
   color: #3D6FA3;
-}
-
-#quarto-document-content .research-nav .nav-item.active {
-  font-weight: normal;
 }
 
 #quarto-document-content .research-nav .nav-count {
@@ -112,7 +108,25 @@ span.doi-icon {
 
 #quarto-document-content section.level2 {
   margin-left: 4rem;
+  margin-bottom: 1rem;
+  padding: 1rem 1.25rem;
   position: relative;
+  background-color: #f6f7f9;
+  border-radius: 8px;
+}
+
+#quarto-document-content section.level2 > h2 {
+  margin-top: 0;
+}
+
+#quarto-document-content section.level2 > :last-child,
+#quarto-document-content section.level2 > p:last-of-type {
+  margin-bottom: 0;
+}
+
+#quarto-document-content section.level2 > div.collapse,
+#quarto-document-content section.level2 > div.collapsing {
+  margin-top: 1rem;
 }
 
 #quarto-document-content section.level2 > h2.year-repeat[data-year]::before {
@@ -134,7 +148,9 @@ span.doi-icon {
 #quarto-document-content div.collapse,
 #quarto-document-content div.collapsing {
   text-align: justify;
-  font-weight: 200;
+  hyphens: auto;
+  font-size: 0.95rem;
+  font-weight: 300;
 }
 
 #quarto-document-content div.collapsing {
@@ -159,6 +175,25 @@ span.doi-icon {
   padding-bottom: 0;
   font-weight: 500;
   font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+#quarto-document-content .pub-venue {
+  font-size: 0.95rem;
+  color: #6c757d;
+}
+
+#quarto-document-content .pub-links {
+  margin-top: 0.75rem;
+}
+
+#quarto-document-content .pub-links > p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 1rem;
+  row-gap: 0.4rem;
+  margin: 0;
 }
 
 #quarto-document-content h2 .pub-type {
@@ -166,7 +201,7 @@ span.doi-icon {
   margin-left: 0.4rem;
   padding: 0.15em 0.55em;
   vertical-align: 0.15em;
-  font-family: "Montserrat", sans-serif;
+  font-family: "Fira Sans", sans-serif;
   font-size: 0.7rem;
   font-weight: 500;
   letter-spacing: 0.03em;
@@ -186,13 +221,13 @@ span.doi-icon {
 
 #toc-title,
 #TOC a.nav-link {
-  font-family: "Montserrat", sans-serif;
+  font-family: "Fira Sans", sans-serif;
   font-size: 0.95rem;
 }
 
 #toc-title {
   margin-bottom: 0.6rem;
-  font-weight: bold;
+  font-weight: 600;
 }
 
 #TOC a.nav-link {

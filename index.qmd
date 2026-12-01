@@ -1,7 +1,5 @@
 ---
-title: "Welcome!"
 pagetitle: "About"
-title-block-banner: "#3D6FA3"
 css:
   - css/styles.css
   - css/narrow-page-style.css

@@ -11,15 +11,15 @@ color:
 
 typography:
   fonts:
-    - family: Montserrat
+    - family: Fira Sans
       source: google
-      weight: [300, 400, 500, 700]
-    - family: IBM Plex Sans
+      weight: [300, 400, 500, 600, 700]
+    - family: Libre Franklin
       source: google
-      weight: [300, 400, 700]
+      weight: [200, 300, 400, 500, 600, 700]
   base:
-    family: IBM Plex Sans
+    family: Libre Franklin
     size: 1.3rem
   headings:
-    family: Montserrat
-    weight: 700
+    family: Fira Sans
+    weight: 600

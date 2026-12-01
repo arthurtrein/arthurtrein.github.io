@@ -19,13 +19,13 @@ pre {
 
 #TOC a.nav-link,
 #toc-title {
-  font-family: "Montserrat", sans-serif;
+  font-family: "Fira Sans", sans-serif;
   font-size: 1rem;
 }
 
 #toc-title {
   margin-bottom: 0.6rem;
-  font-weight: bold;
+  font-weight: 600;
 }
 
 #TOC ul,

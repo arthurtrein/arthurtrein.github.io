@@ -1,7 +1,7 @@
 window.addEventListener("load", function () {
   if (document.fonts && document.fonts.load) {
-    document.fonts.load('200 1em "IBM Plex Sans"');
-    document.fonts.load('italic 200 1em "IBM Plex Sans"');
+    document.fonts.load('300 1em "Libre Franklin"');
+    document.fonts.load('italic 300 1em "Libre Franklin"');
   }
 });
 
