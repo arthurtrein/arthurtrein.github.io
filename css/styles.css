@@ -53,7 +53,7 @@ body:not(.floating) #quarto-content:not(.page-layout-full):not(:has(#quarto-marg
 
 .quarto-listing-category-title,
 .quarto-listing-category .category {
-  font-family: "Montserrat", sans-serif;
+  font-family: "Fira Sans", sans-serif;
   font-size: 0.95rem;
 }
 
@@ -63,7 +63,7 @@ body:not(.floating) #quarto-content:not(.page-layout-full):not(:has(#quarto-marg
 
 .quarto-listing-category-title {
   margin-bottom: 0.6rem;
-  font-weight: bold;
+  font-weight: 600;
 }
 
 .quarto-listing-category .category {
