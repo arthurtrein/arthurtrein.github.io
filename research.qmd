@@ -8,6 +8,7 @@ css:
   - css/research-style.css
 resources:
   - js/research.js
+  - slides/2026-lafonn-gams.pdf
 ---
 
 ::: {.research-intro}
@@ -110,6 +111,15 @@ Whether or not to focus L2 pronunciation instruction in English on “eradicatin
 
 
 # Presentations
+
+## Investigando o desenvolvimento linguístico com Modelos Aditivos Generalizados [Talk]{.pub-type} {data-year="2026"}
+
+**Arthur Trein**\
+[I Encontro do LAFONN, Federal University of Rio Grande do Sul (UFRGS), Porto Alegre, Brazil]{.pub-venue}
+
+::: {.pub-links}
+[<i class="bi bi-file-earmark-slides"></i> Slides](slides/2026-lafonn-gams.pdf)
+:::
 
 ## Modeling cross-linguistic speech influences over time through Generalized Additive Mixed Models: VOT production in Spanish, English and Brazilian Portuguese [Poster]{.pub-type} {data-year="2026"}
 
