@@ -5,6 +5,42 @@ window.addEventListener("load", function () {
   }
 });
 
+function buildEntry(entry) {
+  var h2 = entry.querySelector("h2");
+  if (!h2) return;
+
+  // Zenodo-style label row: date, status, type
+  var labels = document.createElement("div");
+  labels.className = "entry-labels";
+  [["data-year", "label-date"], ["data-status", "label-status"], ["data-type", "label-type"]]
+    .forEach(function (pair) {
+      var value = h2.getAttribute(pair[0]);
+      if (!value) return;
+      var label = document.createElement("span");
+      label.className = "entry-label " + pair[1];
+      label.textContent = value;
+      labels.appendChild(label);
+    });
+  if (labels.children.length) entry.insertBefore(labels, h2);
+
+  // Abstract shown as a clamped preview above the links
+  var abstract = entry.querySelector(":scope > div.collapse");
+  var links = entry.querySelector(":scope > .pub-links");
+  if (abstract && links) {
+    entry.insertBefore(abstract, links);
+    var button = links.querySelector('button[data-bs-toggle="collapse"]');
+    if (button) {
+      button.textContent = "Read more";
+      abstract.addEventListener("shown.bs.collapse", function () {
+        button.textContent = "Show less";
+      });
+      abstract.addEventListener("hidden.bs.collapse", function () {
+        button.textContent = "Read more";
+      });
+    }
+  }
+}
+
 document.addEventListener("DOMContentLoaded", function () {
   var nav = document.querySelector(".research-nav");
   var list = document.querySelector(".research-list");
@@ -20,13 +56,7 @@ document.addEventListener("DOMContentLoaded", function () {
     function (section) {
       var entries = section.querySelectorAll("section.level2");
 
-      var lastYear = null;
-      entries.forEach(function (entry) {
-        var h2 = entry.querySelector("h2");
-        var year = h2.getAttribute("data-year");
-        h2.classList.toggle("year-repeat", !!year && year === lastYear);
-        lastYear = year;
-      });
+      entries.forEach(buildEntry);
 
       var link = document.createElement("a");
       link.className = "nav-item";

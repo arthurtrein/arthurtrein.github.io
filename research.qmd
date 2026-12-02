@@ -26,7 +26,7 @@ I also investigate how listeners rate non-native speech for accentedness and com
 ::: {.research-list}
 # Journal articles
 
-## Brazilian learners’ development of English-L2 pre-fortis clipping patterns: a process-oriented study through Complex Dynamic Systems Theory
+## Brazilian learners’ development of English-L2 pre-fortis clipping patterns: a process-oriented study through Complex Dynamic Systems Theory {data-type="Journal article" data-status="Accepted"}
 
 **Arthur Trein**, Ubiratã Alves, Felipe Kupske and Luana Gauer\
 [Accepted for publication in Revista da ABRALIN]{.pub-venue}
@@ -42,7 +42,7 @@ I also investigate how listeners rate non-native speech for accentedness and com
  Complex Dynamic Systems Theory (CDST) has proven an important epistemological framework for analyzing non-native language phonetic-phonological development. This conceptual framework entails specific methodological considerations, especially when it comes to experimental designs in which developmental trajectories are investigated over time, in process oriented studies. Drawing on a complex-dynamic view of language in association with the Speech Learning Model, the present study aims to investigate the development of the pre-fortis clipping pattern of vowels preceding plosive consonants in English by Brazilian learners. Three participants were tracked longitudinally in 12 data collection points over 13 weeks. Between the first and second data collection point, participants received different types of linguistic input: perceptual training, perceptual training combined with explicit pronunciation instruction, and no pedagogical intervention. Participants’ productions of the target form were acoustically analyzed and tested through Peak Analyses with Monte Carlo Simulations and Change Point Analyses. Results indicate different individual patterns of variability and change, potentially linked to the distinct pedagogical treatments present in the study. The findings underscore the relevance of process-oriented studies for analyzing non-native language phonetic-phonological development, as well as the conceptual compatibility of CDST with the Speech Learning Model. They also highlight the affordances associated with the complementary employment of the two data analysis methods featured in the study.
 :::
 
-## Variability in the development of phonetic-phonological patterns by L2 learners: analyzing length gains in vowels preceding final voiced plosives in L2 English {data-year="2025"}
+## Variability in the development of phonetic-phonological patterns by L2 learners: analyzing length gains in vowels preceding final voiced plosives in L2 English {data-year="2025" data-type="Journal article"}
 
 Ubiratã Alves, **Arthur Trein** and Luana Gauer\
 [Letras de Hoje]{.pub-venue}
@@ -58,7 +58,7 @@ In Complex Dynamic Systems Theory (CDST), intra-individual variability plays a f
 
 # Chapters
 
-## Development of speech fluency in an additional language: Analysis of breakdown rates in the speech of an Argentine learner of Brazilian Portuguese {data-year="2026"}
+## Development of speech fluency in an additional language: Analysis of breakdown rates in the speech of an Argentine learner of Brazilian Portuguese {data-year="2026" data-type="Book chapter"}
 
 Ubiratã Alves, Pollianna Milan, **Arthur Trein**, Cíntia Raquel de Moraes, Felipe Vieira and Laryssa Alves\
 [In book _Cuestiones del lenguaje en contextos académicos y profesionales: enseñanza y traducción_]{.pub-venue}
@@ -72,7 +72,7 @@ Ubiratã Alves, Pollianna Milan, **Arthur Trein**, Cíntia Raquel de Moraes, Fel
 This study investigates the longitudinal development of breakdown fluency in the speech of an advanced Argentine learner of Brazilian Portuguese (L3). The analysis is grounded in Complex Dynamic Systems Theory (CDST), which views language as a non-linear and adaptive system. We analyzed 24 audio recordings of spontaneous speech collected over one year. The study adopted an A-B-A methodological design, with a period of explicit pronunciation instruction between recording sessions 10 and 15. Breakdown fluency was operationalized through measures of silent and filled pauses in both mid-clause and end-of-clause contexts. The results of the Peak Analysis with Monte Carlo Simulations revealed no abrupt changes, which may be attributed to the learner’s high proficiency. However, a Change Point Analysis showed a significant decrease in the duration and quantity of silent end-of-clause pauses. This suggests that even advanced learners continue to develop fluency, and that these changes can occur gradually. The findings also align with previous research indicating that pronunciation instruction may have a positive impact on fluency development.
 :::
 
-## Brazilian Students’ Attitudes Towards Model Varieties of English: Implications for Learner Identity and L2 Pronunciation Development {data-year="2026"}
+## Brazilian Students’ Attitudes Towards Model Varieties of English: Implications for Learner Identity and L2 Pronunciation Development {data-year="2026" data-type="Book chapter"}
 
 Ubiratã Alves, Ronaldo Lima Jr. and **Arthur Trein**\
 [In book _(Mis)Understandings in Multicultural Communication_]{.pub-venue}
@@ -86,7 +86,7 @@ Ubiratã Alves, Ronaldo Lima Jr. and **Arthur Trein**\
 Attitudes towards language varieties and their communities often impact non-native speech development. Their influence is especially striking when it comes to the English language, whose global spread and teaching practices have been decisively shaped by native model prescriptions. Considering this scenario, previous studies have investigated learners’ attitudes towards the two most traditional English pronunciation models, General American (GenAm) and Received Pronunciation (RP), revealing meaningful attitudinal tendencies towards these native varieties. To extend this body of work, we asked 37 advanced Brazilian learners of English to complete a language attitude questionnaire and, using a Verbal Guise Technique, we measured their cognitive, affective, and conative evaluations of two North American English and two British English speakers. Scores from 6-point Likert scales for 11 attitudinal traits revealed a tendency for learners to emulate, and greater identify with, GenAm, while ascribing qualities such as intelligence and responsibility to RP. These results offer insights into how learners infer social meaning from linguistic forms and negotiate their identities through L2 speech. They also add to the debate on how language ideologies shape L2 pronunciation learning. The chapter concludes with implications for future research and practice.
 :::
 
-## Accentedness perception ratings in non-native speaker-listener binomials: Analyzing the influence of proficiency {data-year="2024"}
+## Accentedness perception ratings in non-native speaker-listener binomials: Analyzing the influence of proficiency {data-year="2024" data-type="Book chapter"}
 
 **Arthur Trein**, Ubiratã Alves and Pedro Luchini\
 [In book _Otras Cuestiones del Lenguaje: Traducción y enseñanza de lenguas extranjeras_]{.pub-venue}
@@ -100,7 +100,7 @@ Attitudes towards language varieties and their communities often impact non-nati
 Whether or not to focus L2 pronunciation instruction in English on “eradicating” learners’ foreign accent has been the core question of different pedagogical ideologies. However, teachers and learners are still highly influenced by native models of pronunciation. Given this scenario and the importance of understanding more about the nature of the accentedness construct, this paper aims to investigate the influence of both speakers’ and listeners’ characteristics, specifically non-native proficiency, on accentedness perception. To this aim, five Argentinian speakers of English, ranked in terms of pronunciation proficiency from low to high, were assessed by 40 Brazilian learners of English divided into three general proficiency groups. Resulting scores of 9-point Likert scales representing accentedness levels were explored through a mixed-effects model, with ‘speaker’ and ‘listener group’ as predictor variables. The statistical test revealed a significant effect of the ‘speaker’ variable for the most proficient speaker, followed by a marginally significant interaction of the ‘speaker’ and ‘listener group’ variables for the same speaker and the most proficient listener group. Results indicate that accentedness judgements depend on both speakers’ and listeners’ characteristics, and that non native language learners may rely on the similarity with native models for the assessment of their fellow learners’ speech. Some pedagogical implications of this study for the teaching of L2 pronunciation are thoroughly discussed.
 :::
 
-## Comprehensibility ratings in non-native speaker-listener binomials: implications for NNL teaching {data-year="2022"}
+## Comprehensibility ratings in non-native speaker-listener binomials: implications for NNL teaching {data-year="2022" data-type="Book chapter"}
 
 **Arthur Trein**, Ubiratã Alves and Pedro Luchini\
 [In book _Perspectivas para o ensino de línguas – Volume 6_]{.pub-venue}
@@ -112,7 +112,7 @@ Whether or not to focus L2 pronunciation instruction in English on “eradicatin
 
 # Presentations
 
-## Investigando o desenvolvimento linguístico com Modelos Aditivos Generalizados [Talk]{.pub-type} {data-year="2026"}
+## Investigando o desenvolvimento linguístico com Modelos Aditivos Generalizados {data-year="2026" data-type="Talk"}
 
 **Arthur Trein**\
 [I Encontro do LAFONN, Federal University of Rio Grande do Sul (UFRGS), Porto Alegre, Brazil]{.pub-venue}
@@ -121,7 +121,7 @@ Whether or not to focus L2 pronunciation instruction in English on “eradicatin
 [<i class="bi bi-file-earmark-slides"></i> Slides](slides/2026-lafonn-gams.pdf)
 :::
 
-## Modeling cross-linguistic speech influences over time through Generalized Additive Mixed Models: VOT production in Spanish, English and Brazilian Portuguese [Poster]{.pub-type} {data-year="2026"}
+## Modeling cross-linguistic speech influences over time through Generalized Additive Mixed Models: VOT production in Spanish, English and Brazilian Portuguese {data-year="2026" data-type="Poster"}
 
 **Arthur Trein**, Felipe Vieira and Ubiratã Alves\
 [5th International Conference on Language Attrition (ICLA), Porto Alegre, Brazil]{.pub-venue}
