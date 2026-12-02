@@ -180,17 +180,18 @@ span.doi-icon {
   overflow: hidden;
 }
 
+/* Height-based clamp keeps normal block layout so justification matches the expanded state */
 #quarto-document-content section.level2 > div.collapse:not(.show) > * {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
-  line-clamp: 3;
+  max-height: calc(3 * 1.5em);
   overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent);
+  mask-image: linear-gradient(to bottom, #000 60%, transparent);
 }
 
 #quarto-document-content div.collapse,
 #quarto-document-content div.collapsing {
-  text-align: justify;
+  line-height: 1.5;
+  text-align: left;
   hyphens: auto;
   font-size: 0.95rem;
   font-weight: 300;
@@ -277,8 +278,4 @@ span.doi-icon {
 
 #quarto-document-content section.level2 > div.collapse > p:last-child {
   margin-bottom: 0;
-}
-
-#quarto-document-content section.level2 > div.collapse:not(.show) {
-  text-align: left;
 }
