@@ -1,5 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Charis+SIL:wght@400&display=swap");
 
+:root {
+  --content-width: 1100px;
+}
+
 #quarto-document-content {
   font-size: 1.3rem;
 }
