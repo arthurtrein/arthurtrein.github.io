@@ -26,12 +26,13 @@ I also investigate how listeners rate non-native speech for accentedness and com
 ::: {.research-list}
 # Journal articles
 
-## Brazilian learners’ development of English-L2 pre-fortis clipping patterns: a process-oriented study through Complex Dynamic Systems Theory {data-type="Journal article" data-status="Accepted"}
+## Brazilian learners’ development of English-L2 pre-fortis clipping patterns: a process-oriented study through Complex Dynamic Systems Theory {data-year="2026" data-type="Journal article"}
 
 **Arthur Trein**, Ubiratã Alves, Felipe Kupske and Luana Gauer\
-[Accepted for publication in Revista da ABRALIN]{.pub-venue}
+[Revista da ABRALIN]{.pub-venue}
 
 ::: {.pub-links}
+[<i class="bi bi-link-45deg"></i> Access](https://revista.abralin.org/index.php/abralin/article/view/2367)
 [<i class="bi bi-file-earmark-pdf"></i> Pre-print](https://doi.org/10.31234/osf.io/wqhdn_v3)
 [<span class="osf-icon"></span> Data](https://doi.org/10.17605/OSF.IO/VH3W9)
 <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-trein-alves-kupske-gauer-inpress" aria-expanded="false" aria-controls="abstract-trein-alves-kupske-gauer-inpress">Abstract</button>
@@ -48,7 +49,7 @@ Ubiratã Alves, **Arthur Trein** and Luana Gauer\
 [Letras de Hoje]{.pub-venue}
 
 ::: {.pub-links}
-[<i class="bi bi-globe"></i> Access](https://revistaseletronicas.pucrs.br/fale/article/view/48439)
+[<i class="bi bi-link-45deg"></i> Access](https://revistaseletronicas.pucrs.br/fale/article/view/48439)
 <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-alves-trein-gauer-2025" aria-expanded="false" aria-controls="abstract-alves-trein-gauer-2025">Abstract</button>
 :::
 
@@ -64,7 +65,7 @@ Ubiratã Alves, Pollianna Milan, **Arthur Trein**, Cíntia Raquel de Moraes, Fel
 [In book _Cuestiones del lenguaje en contextos académicos y profesionales: enseñanza y traducción_]{.pub-venue}
 
 ::: {.pub-links}
-[<span class="bi bi-globe"></span> Access](https://www.researchgate.net/publication/417366161_Development_of_speech_fluency_in_an_additional_language_Analysis_of_breakdown_rates_in_the_speech_of_an_Argentine_learner_of_Brazilian_Portuguese)
+[<i class="bi bi-link-45deg"></i> Access](https://www.researchgate.net/publication/417366161_Development_of_speech_fluency_in_an_additional_language_Analysis_of_breakdown_rates_in_the_speech_of_an_Argentine_learner_of_Brazilian_Portuguese)
 <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-alves-milan-trein-moraes-vieira-alves-2026" aria-expanded="false" aria-controls="abstract-alves-milan-trein-moraes-vieira-alves-2026">Abstract</button>
 :::
 
@@ -78,7 +79,7 @@ Ubiratã Alves, Ronaldo Lima Jr. and **Arthur Trein**\
 [In book _(Mis)Understandings in Multicultural Communication_]{.pub-venue}
 
 ::: {.pub-links}
-[<span class="doi-icon"></span> Access](https://doi.org/10.1007/978-3-032-08143-8_7)
+[<i class="bi bi-link-45deg"></i> Access](https://doi.org/10.1007/978-3-032-08143-8_7)
 <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-alves-limajr-trein-2026" aria-expanded="false" aria-controls="abstract-alves-limajr-trein-2026">Abstract</button>
 :::
 
@@ -92,7 +93,7 @@ Attitudes towards language varieties and their communities often impact non-nati
 [In book _Otras Cuestiones del Lenguaje: Traducción y enseñanza de lenguas extranjeras_]{.pub-venue}
 
 ::: {.pub-links}
-[<span class="bi bi-globe"></span> Access](https://www.researchgate.net/publication/381293400_Accentedness_perception_ratings_in_non-native_speaker-listener_binomials_Analyzing_the_influence_of_proficiency7)
+[<i class="bi bi-link-45deg"></i> Access](https://www.researchgate.net/publication/381293400_Accentedness_perception_ratings_in_non-native_speaker-listener_binomials_Analyzing_the_influence_of_proficiency7)
 <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-trein-alves-luchini-2024" aria-expanded="false" aria-controls="abstract-trein-alves-luchini-2024">Abstract</button>
 :::
 
@@ -106,7 +107,7 @@ Whether or not to focus L2 pronunciation instruction in English on “eradicatin
 [In book _Perspectivas para o ensino de línguas – Volume 6_]{.pub-venue}
 
 ::: {.pub-links}
-[<span class="bi bi-globe"></span> Access](https://www.researchgate.net/publication/360852192_Comprehensibility_ratings_in_non-native_speaker-listener_binomials_implications_for_NNL_teaching)
+[<i class="bi bi-link-45deg"></i> Access](https://www.researchgate.net/publication/360852192_Comprehensibility_ratings_in_non-native_speaker-listener_binomials_implications_for_NNL_teaching)
 :::
 
 
@@ -127,7 +128,7 @@ Whether or not to focus L2 pronunciation instruction in English on “eradicatin
 [5th International Conference on Language Attrition (ICLA), Porto Alegre, Brazil]{.pub-venue}
 
 ::: {.pub-links}
-[<span class="doi-icon"></span> Access](https://doi.org/10.5281/zenodo.23922642)
+[<i class="bi bi-link-45deg"></i> Access](https://doi.org/10.5281/zenodo.23922642)
 :::
 :::
 
