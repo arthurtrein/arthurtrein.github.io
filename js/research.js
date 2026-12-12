@@ -30,14 +30,45 @@ function buildEntry(entry) {
     entry.insertBefore(abstract, links);
     var button = links.querySelector('button[data-bs-toggle="collapse"]');
     if (button) {
-      button.textContent = "Read more";
-      abstract.addEventListener("shown.bs.collapse", function () {
-        button.textContent = "Show less";
-      });
-      abstract.addEventListener("hidden.bs.collapse", function () {
-        button.textContent = "Read more";
-      });
+      var icon = document.createElement("i");
+      icon.setAttribute("aria-hidden", "true");
+      button.className = "abstract-toggle";
+      var text = document.createElement("span");
+      button.replaceChildren(text, icon);
+
+      // Chevron points down to expand, up to collapse
+      var setExpanded = function (expanded) {
+        icon.className = "bi bi-chevron-" + (expanded ? "up" : "down");
+        text.textContent = expanded ? "Show less" : "Read more";
+      };
+      setExpanded(false);
+      abstract.addEventListener("show.bs.collapse", function () { setExpanded(true); });
+      abstract.addEventListener("hide.bs.collapse", function () { setExpanded(false); });
     }
+  }
+
+  // BibTeX record, toggled by a button at the end of the links row
+  var bib = entry.querySelector(":scope > .bib-entry");
+  if (bib && links) {
+    var bibButton = document.createElement("button");
+    bib.id = "bib-" + entry.id;
+    bibButton.type = "button";
+    bibButton.className = "btn btn-outline-secondary btn-sm bib-toggle";
+    bibButton.textContent = ".bib";
+    bibButton.setAttribute("aria-label", "Show BibTeX (.bib) entry");
+    bibButton.setAttribute("aria-controls", bib.id);
+    bibButton.setAttribute("aria-expanded", "false");
+    bibButton.addEventListener("click", function () {
+      var open = bib.classList.toggle("show");
+      bibButton.setAttribute("aria-expanded", String(open));
+    });
+    var row = links.querySelector("p") || links;
+    row.insertBefore(bibButton, row.querySelector(".abstract-toggle"));
+    links.after(bib);
+
+    // Column where field values start, so wrapped lines align with them
+    var field = bib.textContent.match(/^ +\w+ *= \{/m);
+    if (field) bib.style.setProperty("--bib-indent", field[0].length + "ch");
   }
 }
 

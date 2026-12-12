@@ -201,17 +201,63 @@ span.doi-icon {
   transition: none;
 }
 
-#quarto-document-content button[data-bs-toggle="collapse"] {
+/* Chevron at the right end of the links row */
+#quarto-document-content button.abstract-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: auto;
+  padding: 0.15rem 0;
+  color: #3D6FA3;
+  font-size: 0.95rem;
+  line-height: 1;
+  background: none;
+  border: 0;
+}
+
+#quarto-document-content button.abstract-toggle:hover {
+  color: #000;
+}
+
+#quarto-document-content button.bib-toggle {
   color: #3D6FA3;
   border-color: #3D6FA3;
 }
 
-#quarto-document-content button[data-bs-toggle="collapse"]:hover,
-#quarto-document-content button[data-bs-toggle="collapse"]:active,
-#quarto-document-content button[data-bs-toggle="collapse"][aria-expanded="true"] {
+#quarto-document-content button.bib-toggle:hover,
+#quarto-document-content button.bib-toggle:active,
+#quarto-document-content button.bib-toggle[aria-expanded="true"] {
   color: #fff;
   background-color: #3D6FA3;
   border-color: #3D6FA3;
+}
+
+#quarto-document-content .bib-entry {
+  display: none;
+  margin-top: 0.75rem;
+}
+
+#quarto-document-content .bib-entry.show {
+  display: block;
+}
+
+#quarto-document-content .bib-entry div.sourceCode {
+  margin: 0;
+}
+
+#quarto-document-content .bib-entry pre.sourceCode > code.sourceCode {
+  font-size: 0.8rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Hanging indent: wrapped lines align with the field value */
+#quarto-document-content .bib-entry code.sourceCode > span {
+  display: inline-block;
+  box-sizing: border-box;
+  width: 100%;
+  padding-left: var(--bib-indent, 2ch);
+  text-indent: calc(-1 * var(--bib-indent, 2ch));
 }
 
 #quarto-document-content h2 {
