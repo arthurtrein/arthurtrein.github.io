@@ -38,6 +38,22 @@ I also investigate how listeners rate non-native speech for accentedness and com
 <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-trein-alves-kupske-gauer-inpress" aria-expanded="false" aria-controls="abstract-trein-alves-kupske-gauer-inpress">Abstract</button>
 :::
 
+::: {.bib-entry}
+```bibtex
+@article{trein2026clipping,
+  author  = {Trein, Arthur Dexheimer and Alves, Ubiratã Kickhöfel and Kupske, Felipe Flores and Gauer, Luana Tiburi Dani},
+  title   = {Desenvolvimento, por aprendizes brasileiros, do padrão de pre-fortis clipping de {inglês-L2}: um estudo de processo via {Teoria dos Sistemas Dinâmicos Complexos}},
+  journal = {Revista da ABRALIN},
+  year    = {2026},
+  volume  = {25},
+  number  = {1},
+  pages   = {1--31},
+  doi     = {10.25189/rabralin.v25i1.2367},
+  langid  = {portuguese}
+}
+```
+:::
+
 
 ::: {#abstract-trein-alves-kupske-gauer-inpress .collapse}
  Complex Dynamic Systems Theory (CDST) has proven an important epistemological framework for analyzing non-native language phonetic-phonological development. This conceptual framework entails specific methodological considerations, especially when it comes to experimental designs in which developmental trajectories are investigated over time, in process oriented studies. Drawing on a complex-dynamic view of language in association with the Speech Learning Model, the present study aims to investigate the development of the pre-fortis clipping pattern of vowels preceding plosive consonants in English by Brazilian learners. Three participants were tracked longitudinally in 12 data collection points over 13 weeks. Between the first and second data collection point, participants received different types of linguistic input: perceptual training, perceptual training combined with explicit pronunciation instruction, and no pedagogical intervention. Participants’ productions of the target form were acoustically analyzed and tested through Peak Analyses with Monte Carlo Simulations and Change Point Analyses. Results indicate different individual patterns of variability and change, potentially linked to the distinct pedagogical treatments present in the study. The findings underscore the relevance of process-oriented studies for analyzing non-native language phonetic-phonological development, as well as the conceptual compatibility of CDST with the Speech Learning Model. They also highlight the affordances associated with the complementary employment of the two data analysis methods featured in the study.
@@ -51,6 +67,22 @@ Ubiratã Alves, **Arthur Trein** and Luana Gauer\
 ::: {.pub-links}
 [<i class="bi bi-link-45deg"></i> Access](https://revistaseletronicas.pucrs.br/fale/article/view/48439)
 <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-alves-trein-gauer-2025" aria-expanded="false" aria-controls="abstract-alves-trein-gauer-2025">Abstract</button>
+:::
+
+::: {.bib-entry}
+```bibtex
+@article{alves2025variability,
+  author  = {Alves, Ubiratã Kickhöfel and Trein, Arthur Dexheimer and Gauer, Luana Tiburi Dani},
+  title   = {Variability in the development of phonetic-phonological patterns by {L2} learners: analyzing length gains in vowels preceding final voiced plosives in {L2} {English}},
+  journal = {Letras de Hoje},
+  year    = {2025},
+  volume  = {60},
+  number  = {1},
+  pages   = {1--15},
+  doi     = {10.15448/1984-7726.2025.1.48439},
+  langid  = {portuguese}
+}
+```
 :::
 
 ::: {#abstract-alves-trein-gauer-2025 .collapse}
@@ -69,6 +101,22 @@ Ubiratã Alves, Pollianna Milan, **Arthur Trein**, Cíntia Raquel de Moraes, Fel
 <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-alves-milan-trein-moraes-vieira-alves-2026" aria-expanded="false" aria-controls="abstract-alves-milan-trein-moraes-vieira-alves-2026">Abstract</button>
 :::
 
+::: {.bib-entry}
+```bibtex
+@incollection{alves2026fluency,
+  author    = {Alves, Ubiratã Kickhöfel and Milan, Pollianna and Trein, Arthur Dexheimer and de Moraes, Cíntia Raquel and Vieira, Felipe Guedes Moreira and Alves, Laryssa},
+  title     = {Development of speech fluency in an additional language: {Analysis} of breakdown rates in the speech of an {Argentine} learner of {Brazilian Portuguese}},
+  editor    = {Luchini, Pedro Luis and Alves, Ubiratã Kickhöfel and Innocentini, Viviana A. and Lazzaro-Salazar, Mariana and Borgnia, Claudia Alejandra},
+  booktitle = {Cuestiones del lenguaje en contextos académicos y profesionales: enseñanza y traducción},
+  publisher = {Universidad Nacional de Mar del Plata},
+  address   = {Mar del Plata},
+  year      = {2026},
+  pages     = {111--131},
+  isbn      = {978-987-811-281-7}
+}
+```
+:::
+
 ::: {#abstract-alves-milan-trein-moraes-vieira-alves-2026 .collapse}
 This study investigates the longitudinal development of breakdown fluency in the speech of an advanced Argentine learner of Brazilian Portuguese (L3). The analysis is grounded in Complex Dynamic Systems Theory (CDST), which views language as a non-linear and adaptive system. We analyzed 24 audio recordings of spontaneous speech collected over one year. The study adopted an A-B-A methodological design, with a period of explicit pronunciation instruction between recording sessions 10 and 15. Breakdown fluency was operationalized through measures of silent and filled pauses in both mid-clause and end-of-clause contexts. The results of the Peak Analysis with Monte Carlo Simulations revealed no abrupt changes, which may be attributed to the learner’s high proficiency. However, a Change Point Analysis showed a significant decrease in the duration and quantity of silent end-of-clause pauses. This suggests that even advanced learners continue to develop fluency, and that these changes can occur gradually. The findings also align with previous research indicating that pronunciation instruction may have a positive impact on fluency development.
 :::
@@ -81,6 +129,24 @@ Ubiratã Alves, Ronaldo Lima Jr. and **Arthur Trein**\
 ::: {.pub-links}
 [<i class="bi bi-link-45deg"></i> Access](https://doi.org/10.1007/978-3-032-08143-8_7)
 <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-alves-limajr-trein-2026" aria-expanded="false" aria-controls="abstract-alves-limajr-trein-2026">Abstract</button>
+:::
+
+::: {.bib-entry}
+```bibtex
+@incollection{alves2026attitudes,
+  author    = {Alves, Ubiratã Kickhöfel and {Lima Jr.}, Ronaldo and Trein, Arthur Dexheimer},
+  title     = {{Brazilian} Students’ Attitudes Towards Model Varieties of {English}: {Implications} for Learner Identity and {L2} Pronunciation Development},
+  editor    = {Sardegna, Veronica G. and Lazzaro-Salazar, Mariana and Luchini, Pedro L.},
+  booktitle = {(Mis)Understandings in Multicultural Communication: Implications for Second Language Classrooms and Professional Settings},
+  series    = {Second Language Learning and Teaching},
+  publisher = {Springer Nature Switzerland},
+  address   = {Cham},
+  year      = {2026},
+  pages     = {111--131},
+  doi       = {10.1007/978-3-032-08143-8_7},
+  isbn      = {978-3-032-08143-8}
+}
+```
 :::
 
 ::: {#abstract-alves-limajr-trein-2026 .collapse}
@@ -97,6 +163,22 @@ Attitudes towards language varieties and their communities often impact non-nati
 <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-trein-alves-luchini-2024" aria-expanded="false" aria-controls="abstract-trein-alves-luchini-2024">Abstract</button>
 :::
 
+::: {.bib-entry}
+```bibtex
+@incollection{trein2024accentedness,
+  author    = {Trein, Arthur Dexheimer and Alves, Ubiratã Kickhöfel and Luchini, Pedro Luis},
+  title     = {Accentedness perception ratings in non-native speaker-listener binomials: {Analyzing} the influence of proficiency},
+  editor    = {Luchini, Pedro Luis and Alves, Ubiratã Kickhöfel and Innocentini, Viviana},
+  booktitle = {Otras cuestiones del lenguaje: traducción y enseñanza de lenguas extranjeras},
+  publisher = {Universidad Nacional de Mar del Plata},
+  address   = {Mar del Plata},
+  year      = {2024},
+  pages     = {369--387},
+  isbn      = {978-987-811-166-7}
+}
+```
+:::
+
 ::: {#abstract-trein-alves-luchini-2024 .collapse}
 Whether or not to focus L2 pronunciation instruction in English on “eradicating” learners’ foreign accent has been the core question of different pedagogical ideologies. However, teachers and learners are still highly influenced by native models of pronunciation. Given this scenario and the importance of understanding more about the nature of the accentedness construct, this paper aims to investigate the influence of both speakers’ and listeners’ characteristics, specifically non-native proficiency, on accentedness perception. To this aim, five Argentinian speakers of English, ranked in terms of pronunciation proficiency from low to high, were assessed by 40 Brazilian learners of English divided into three general proficiency groups. Resulting scores of 9-point Likert scales representing accentedness levels were explored through a mixed-effects model, with ‘speaker’ and ‘listener group’ as predictor variables. The statistical test revealed a significant effect of the ‘speaker’ variable for the most proficient speaker, followed by a marginally significant interaction of the ‘speaker’ and ‘listener group’ variables for the same speaker and the most proficient listener group. Results indicate that accentedness judgements depend on both speakers’ and listeners’ characteristics, and that non native language learners may rely on the similarity with native models for the assessment of their fellow learners’ speech. Some pedagogical implications of this study for the teaching of L2 pronunciation are thoroughly discussed.
 :::
@@ -108,6 +190,23 @@ Whether or not to focus L2 pronunciation instruction in English on “eradicatin
 
 ::: {.pub-links}
 [<i class="bi bi-link-45deg"></i> Access](https://www.researchgate.net/publication/360852192_Comprehensibility_ratings_in_non-native_speaker-listener_binomials_implications_for_NNL_teaching)
+:::
+
+::: {.bib-entry}
+```bibtex
+@incollection{trein2022comprehensibility,
+  author    = {Trein, Arthur Dexheimer and Alves, Ubiratã Kickhöfel and Luchini, Pedro Luis},
+  title     = {Comprehensibility ratings in non-native speaker-listener binomials: implications for {NNL} teaching},
+  editor    = {de Sousa, Alexandre Melo and García, Rosane and dos Santos, Tatiane Castro},
+  booktitle = {Perspectivas para o ensino de línguas},
+  publisher = {Edufac},
+  address   = {Rio Branco},
+  year      = {2022},
+  volume    = {6},
+  pages     = {22--32},
+  isbn      = {978-65-88975-44-2}
+}
+```
 :::
 
 
@@ -122,6 +221,18 @@ Whether or not to focus L2 pronunciation instruction in English on “eradicatin
 [<i class="bi bi-file-earmark-slides"></i> Slides](slides/2026-lafonn-gams.pdf)
 :::
 
+::: {.bib-entry}
+```bibtex
+@misc{trein2026gams,
+  author       = {Trein, Arthur Dexheimer},
+  title        = {Investigando o desenvolvimento linguístico com {Modelos Aditivos Generalizados}},
+  howpublished = {Talk at the I Encontro do LAFONN, Federal University of Rio Grande do Sul (UFRGS), Porto Alegre, Brazil},
+  year         = {2026},
+  url          = {https://arthurtrein.github.io/slides/2026-lafonn-gams.pdf}
+}
+```
+:::
+
 ## Modeling cross-linguistic speech influences over time through Generalized Additive Mixed Models: VOT production in Spanish, English and Brazilian Portuguese {data-year="2026" data-type="Poster"}
 
 **Arthur Trein**, Felipe Vieira and Ubiratã Alves\
@@ -129,6 +240,19 @@ Whether or not to focus L2 pronunciation instruction in English on “eradicatin
 
 ::: {.pub-links}
 [<i class="bi bi-link-45deg"></i> Access](https://doi.org/10.5281/zenodo.23922642)
+:::
+
+::: {.bib-entry}
+```bibtex
+@misc{trein2026vot,
+  author       = {Trein, Arthur Dexheimer and Vieira, Felipe Guedes Moreira and Alves, Ubiratã Kickhöfel},
+  title        = {Modeling cross-linguistic speech influences over time through {Generalized Additive Mixed Models}: {VOT} production in {Spanish}, {English} and {Brazilian Portuguese}},
+  howpublished = {Poster at the 5th International Conference on Language Attrition (ICLA), Porto Alegre, Brazil},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.23922642}
+}
+```
 :::
 :::
 
